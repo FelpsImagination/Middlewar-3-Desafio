@@ -1,0 +1,24 @@
+{
+  "name": "middleware3-exercise",
+  "version": "1.0.0",
+  "description": "Exercício 12 - Integração com Banco de Dados NeDB",
+  "main": "src/server.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "nodemon src/server.ts",
+    "clean": "rm -rf src/data/users.db"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "nedb": "^1.8.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0",
+    "nodemon": "^3.0.0",
+    "@types/node": "^20.0.0",
+    "@types/express": "^4.17.17",
+    "@types/nedb": "^1.8.12"
+  }
+}
